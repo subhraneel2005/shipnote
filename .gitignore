@@ -1,0 +1,24 @@
+# deps
+node_modules
+.pnp
+.pnp.js
+
+# next
+.next
+out
+next-env.d.ts
+*.tsbuildinfo
+
+# env / secrets
+.env
+.env.local
+.env.*.local
+
+# local data (db, uploads, generated carousels, logs)
+data/
+!data/.gitkeep
+
+# misc
+.DS_Store
+*.log
+npm-debug.log*
